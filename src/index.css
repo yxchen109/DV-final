@@ -1,0 +1,15 @@
+@font-face {
+  font-family: 'Noto Sans TC';
+  src: local('Noto Sans TC'), url('../public/fonts/NotoSansTC-Regular.ttf') format('opentype');
+}
+body {
+  margin: 0;
+  font-family: 'Noto Sans TC', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+    monospace;
+}
